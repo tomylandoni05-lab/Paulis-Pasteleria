@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Paulis Pastelería - Laminados, Café y Pastelería Artesanal</title>
+<meta name="description" content="Laminados, café y pastelería artesanal en Buenos Aires. Tradición francesa con calidez porteña."/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface": "#1b1c1c",
+                      "primary-fixed": "#cee6f3",
+                      "background": "#fbf9f8",
+                      "primary-fixed-dim": "#b2cad7",
+                      "inverse-surface": "#303030",
+                      "surface-container": "#efeded",
+                      "primary": "#4b626c",
+                      "tertiary": "#5a5f62",
+                      "secondary-container": "#c1e5f7",
+                      "surface": "#fbf9f8",
+                      "on-secondary-container": "#456777",
+                      "surface-container-high": "#eae8e7",
+                      "on-primary-fixed-variant": "#344a54",
+                      "inverse-primary": "#b2cad7",
+                      "surface-bright": "#fbf9f8",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-low": "#f5f3f3",
+                      "on-surface-variant": "#42474b",
+                      "error": "#ba1a1a",
+                      "on-secondary": "#ffffff",
+                      "tertiary-fixed-dim": "#c3c7ca",
+                      "on-tertiary-container": "#62676a",
+                      "on-primary": "#ffffff",
+                      "on-secondary-fixed-variant": "#284b5a",
+                      "on-secondary-fixed": "#001f2a",
+                      "on-tertiary-fixed-variant": "#43474a",
+                      "on-background": "#1b1c1c",
+                      "on-error": "#ffffff",
+                      "secondary-fixed-dim": "#a8ccde",
+                      "tertiary-fixed": "#dfe3e6",
+                      "surface-variant": "#e4e2e2",
+                      "inverse-on-surface": "#f2f0f0",
+                      "secondary-fixed": "#c4e8fa",
+                      "surface-container-highest": "#e4e2e2",
+                      "error-container": "#ffdad6",
+                      "outline-variant": "#c2c7cb",
+                      "surface-dim": "#dbd9d9",
+                      "on-tertiary-fixed": "#171c1f",
+                      "outline": "#73787b",
+                      "secondary": "#416373",
+                      "on-primary-fixed": "#061e28",
+                      "on-error-container": "#93000a",
+                      "primary-container": "#d1e9f6",
+                      "tertiary-container": "#e2e6e9",
+                      "surface-tint": "#4b626c",
+                      "on-primary-container": "#536974"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "lg": "24px",
+                      "sm": "8px",
+                      "md": "16px",
+                      "xs": "4px",
+                      "xl": "40px",
+                      "container-max": "1200px",
+                      "gutter": "24px",
+                      "xxl": "80px"
+              },
+              "fontFamily": {
+                      "display-md": ["Noto Serif"],
+                      "body-lg": ["Be Vietnam Pro"],
+                      "label-lg": ["Be Vietnam Pro"],
+                      "headline-lg": ["Noto Serif"],
+                      "display-lg": ["Noto Serif"],
+                      "body-sm": ["Be Vietnam Pro"],
+                      "headline-md": ["Noto Serif"],
+                      "label-sm": ["Be Vietnam Pro"],
+                      "body-md": ["Be Vietnam Pro"]
+              },
+              "fontSize": {
+                      "display-md": ["36px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "label-lg": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "headline-lg": ["28px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "headline-md": ["22px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                      "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-sky-50/50 dark:border-slate-800 shadow-sm shadow-sky-100/10">
+<div class="flex justify-between items-center max-w-[1200px] mx-auto px-6 h-20">
+<div class="text-2xl font-serif tracking-widest uppercase text-slate-900 dark:text-white">
+                Paulis Pastelería
+            </div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-sky-600 dark:text-sky-300 font-medium border-b border-sky-200 pb-1 font-serif antialiased" href="#ubicacion">Inicio</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-sky-400 transition-colors font-serif antialiased" href="https://drive.google.com/file/d/1reQrMvMGMxN9yuxVB6v9I5uEiIkSjWWF/view" target="_blank">Carta</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-sky-400 transition-colors font-serif antialiased" href="#contacto">Contacto</a>
+</nav>
+<!-- BOTÓN VER CARTA ELIMINADO -->
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A cinematic, high-angle shot of golden-brown artisanal croissants and flaky pastries arranged on a marble counter next to a steaming cup of latte. The lighting is soft and natural, streaming from a nearby window, casting long, gentle shadows. The color palette is dominated by warm buttery tones, soft whites, and a touch of celeste blue in the ceramic wear. The overall atmosphere is premium, calm, and evokes the smell of freshly baked bread in a high-end European bakery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKyjtAJUFg0FVvD_3QL7VaF2LLgI8zmsh7qWc0HOyOl-X1V8-EKcUgpMbicE1Wog1tmY2qq4Il3sz3iaOvVOSXCLcST0E89GnkwQdlVr0Mya9Ya7xHgow6EmSiB3f3hsH56u9Vo82I_D1EYNqfgYdGQjjkPMs_n50jllxq-aDGWva8OOG12I8T-8UEd5HYvuitZN6HLKMNkEW67WQFBKjay4gQ0b4zdJ7U2gPvgl2KkCK5qlG2sCFrdYMKhalRVBsBT632o29nby8" loading="eager"/>
+<div class="absolute inset-0 bg-slate-900/30 backdrop-brightness-90"></div>
+</div>
+<div class="relative z-10 text-center px-6 max-w-4xl">
+<h1 class="font-display-lg text-white mb-6 tracking-tight">
+                    Laminados, café y pastelería artesanal
+                </h1>
+<p class="font-body-lg text-white/90 mb-10 max-w-2xl mx-auto">
+                    Un refugio de sabor donde la tradición francesa se encuentra con la calidez porteña. Cada pieza es una obra de arte creada para deleitar tus sentidos.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<a href="https://drive.google.com/file/d/1reQrMvMGMxN9yuxVB6v9I5uEiIkSjWWF/view" target="_blank" class="bg-secondary-container text-on-secondary-container px-10 py-4 rounded-xl font-label-lg text-lg hover:shadow-xl hover:-translate-y-1 transition-all active:scale-95 shadow-lg text-center">
+                        Ver Carta
+</a>
+</div>
+</div>
+</section>
+
+<!-- Sobre Nosotros Section -->
+<section class="py-xxl bg-background">
+<div class="max-w-[1200px] mx-auto px-gutter">
+<div class="grid md:grid-cols-2 gap-xl items-center">
+<div class="relative rounded-2xl overflow-hidden aspect-square">
+<img class="w-full h-full object-cover" data-alt="A close-up shot of an artisan baker's hands dusted with flour, delicately folding dough for a croissant. The scene is set in a bright, minimalist kitchen with stainless steel surfaces and soft morning light. The color palette is clean, featuring whites, light grays, and the warm tan of the dough. The mood is focused and artisanal, emphasizing the craftsmanship and dedication behind each pastry." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY6ubtoCQ5DHOFn35fOw61zP03zqVivnuW2fc3-wPPYPVSK8twceoja16G8wIDAQ0OvzI5ToVEviQjbG979s5AVo3REBtXgNwSj7_G40hwUSZel4ET4LxuZQk088RjuyN2BRu5wOcskix1Pe-zusqFj9MaVf02oF7jZcthPxQhNiyJ8zTHOJ1qAGOAgjWzSLtH9jg6tjRI4A2skBVXVlL4PmMVqf5i-yCobTJKRrV6sU1GFRtThxCVqyCNMqi_1ccYIXTwi9WTYiM" loading="lazy"/>
+</div>
+<div>
+<span class="text-primary font-label-sm uppercase tracking-widest mb-4 block">Nuestra Historia</span>
+<h2 class="font-display-md text-on-surface mb-8">El arte de lo simple</h2>
+<p class="font-body-lg text-on-surface-variant mb-10 leading-relaxed">
+                            Paulis Pastelería nació del sueño de transformar ingredientes nobles en momentos inolvidables. Cada mañana, nuestro obrador se llena del aroma a mantequilla y café recién tostado, honrando los procesos lentos y la paciencia que la verdadera excelencia requiere.
+                        </p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+<div class="p-6 bg-white rounded-xl shadow-sm border border-sky-50 text-center transition-transform hover:-translate-y-2">
+<span class="material-symbols-outlined text-primary mb-3 block text-3xl" data-icon="oven_gen">oven_gen</span>
+<p class="font-label-sm text-on-surface font-bold uppercase">Elaboración propia</p>
+</div>
+<div class="p-6 bg-white rounded-xl shadow-sm border border-sky-50 text-center transition-transform hover:-translate-y-2">
+<span class="material-symbols-outlined text-primary mb-3 block text-3xl" data-icon="temp_preferences_custom">temp_preferences_custom</span>
+<p class="font-label-sm text-on-surface font-bold uppercase">Calidad artesanal</p>
+</div>
+<div class="p-6 bg-white rounded-xl shadow-sm border border-sky-50 text-center transition-transform hover:-translate-y-2">
+<span class="material-symbols-outlined text-primary mb-3 block text-3xl" data-icon="star">star</span>
+<p class="font-label-sm text-on-surface font-bold uppercase">Ingredientes premium</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Ubicación Section -->
+<section class="py-xxl bg-surface" id="ubicacion">
+<div class="max-w-[1200px] mx-auto px-gutter">
+<div class="flex flex-col lg:flex-row gap-xl items-stretch">
+<div class="lg:w-1/3 flex flex-col justify-center">
+<span class="text-primary font-label-sm uppercase tracking-widest mb-4 block">Visitanos</span>
+<h2 class="font-display-md text-on-surface mb-6">Nuestra Casa</h2>
+<div class="space-y-6 mb-8">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+<p class="font-body-md text-on-surface-variant">Av. Emilio Castro 6907,<br/>Buenos Aires, Argentina</p>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="schedule">schedule</span>
+<p class="font-body-md text-on-surface-variant">Martes a Domingo<br/>8:00 - 20:00 hs</p>
+</div>
+</div>
+<a href="https://www.google.com/maps/dir/?api=1&destination=Av.+Emilio+Castro+6907,+Buenos+Aires,+Argentina&travelmode=driving" target="_blank" class="w-fit border-2 border-primary text-primary px-8 py-3 rounded-lg font-label-lg hover:bg-primary hover:text-on-primary transition-all flex items-center gap-2 shadow-sm hover:shadow-md">
+                            Cómo llegar
+                            <span class="material-symbols-outlined text-lg" data-icon="directions">directions</span>
+</a>
+</div>
+<div class="lg:w-2/3 h-[400px] rounded-2xl overflow-hidden shadow-xl border border-outline-variant/30">
+<!-- MAPA REAL DE GOOGLE MAPS -->
+<iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.361785614614!2d-58.475199684745!3d-34.583999480370!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb5e4f8b8b8b9%3A0x4b8b8b8b8b8b8b8b!2sAv.+Emilio+Castro+6907%2C+C1419+DJT+Cdad.+Aut%C3%B3noma+de+Buenos+Aires!5e0!3m2!1ses!2sar!4v1700000000000!5m2!1ses!2sar"
+    width="100%" 
+    height="100%" 
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy" 
+    referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Contacto Section -->
+<section class="py-xxl bg-primary-container/20" id="contacto">
+<div class="max-w-4xl mx-auto px-gutter text-center">
+<h2 class="font-display-md text-on-surface mb-4">¿Hacemos algo especial?</h2>
+<p class="font-body-lg text-on-surface-variant mb-10">Hacé tu pedido o consulta directamente por WhatsApp. Respondemos en el momento.</p>
+<a class="inline-flex items-center gap-4 bg-[#25D366] text-white px-12 py-5 rounded-full font-label-lg text-xl hover:scale-105 transition-transform shadow-xl" 
+   href="https://api.whatsapp.com/send/?phone=5491132092358&text=¡Hola!%20Quiero%20hacer%20un%20pedido%20en%20Paulis%20Pastelería.&type=phone_number&app_absent=0" 
+   target="_blank">
+<span class="material-symbols-outlined text-3xl" data-icon="chat">chat</span>
+                    Hacé tu pedido o consulta
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-sky-50 dark:border-slate-900 bg-white dark:bg-slate-950 pt-16 pb-8 mt-20">
+<div class="max-w-[1200px] mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8 text-center md:text-left">
+<div class="flex flex-col gap-2">
+<div class="font-serif italic text-xl text-slate-800 dark:text-slate-200">Paulis Pastelería</div>
+<div class="font-serif text-slate-500 dark:text-slate-400 text-sm tracking-wide max-w-xs">
+                    Laminados, café y pastelería artesanal. Hecho con amor en Buenos Aires.
+                </div>
+</div>
+<nav class="flex gap-8">
+<a class="font-serif text-slate-400 hover:text-sky-500 dark:text-slate-500 dark:hover:text-sky-300 transition-opacity cursor-pointer" href="https://drive.google.com/file/d/1reQrMvMGMxN9yuxVB6v9I5uEiIkSjWWF/view" target="_blank">Carta</a>
+<a class="font-serif text-slate-400 hover:text-sky-500 dark:text-slate-500 dark:hover:text-sky-300 transition-opacity cursor-pointer" href="https://api.whatsapp.com/send/?phone=5491132092358&text=¡Hola!%20Paulis%20Pastelería&type=phone_number&app_absent=0" target="_blank">WhatsApp</a>
+<a class="font-serif text-slate-400 hover:text-sky-500 dark:text-slate-500 dark:hover:text-sky-300 transition-opacity cursor-pointer" href="#ubicacion">Ubicación</a>
+</nav>
+<div class="flex flex-col gap-2">
+<div class="font-serif text-slate-500 dark:text-slate-400 text-sm tracking-wide">
+                    © 2024 Paulis Pastelería. Laminados, café y pastelería artesanal.
+                </div>
+<div class="font-serif text-slate-400 dark:text-slate-600 text-xs uppercase tracking-widest">
+                    Martes a Domingo 8:00 - 20:00
+                </div>
+</div>
+</div>
+</footer>
+</body>
+</html>
